@@ -31,10 +31,11 @@ The project focuses on:
 ---
 
 # 📲 Folded & Unfolded Support
-
 Purple for DUO is designed to adapt automatically to different screen configurations.
 
 ## 📱 Folded Mode
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 8 22 28 AM" src="https://github.com/user-attachments/assets/0ed78b19-c9cc-407b-83e6-0dd706d2a27c" />
+
 
 When the device is folded, the application provides a familiar, compact iPhone experience.
 
@@ -47,7 +48,7 @@ When the device is folded, the application provides a familiar, compact iPhone e
 - Familiar iOS navigation patterns.
 
 ## 📖 Unfolded Mode
-
+<img width="1042" height="748" alt="Screenshot 2026-12-14 at 8 21 50 AM" src="https://github.com/user-attachments/assets/7937eec2-0d65-4fb6-b78e-8b6d05ff406a" />
 When the device is unfolded, the interface takes advantage of the additional display space.
 
 **Features include:**
