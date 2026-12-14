@@ -1,0 +1,1110 @@
+<div align="center">
+
+# 💜 Purple for DUO
+
+### Reimagining Purple VRS for iPhone Duo
+
+**A modern SwiftUI redesign concept featuring adaptive layouts, Liquid Glass, native Apple interfaces, and accessibility-focused features for Deaf and Hard of Hearing users.**
+
+![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-iOS-202020?style=for-the-badge&logo=apple&logoColor=white)
+![Status](https://img.shields.io/badge/Status-UI%20Prototype-8A2BE2?style=for-the-badge)
+![Accessibility](https://img.shields.io/badge/Focus-Accessibility-6F42C1?style=for-the-badge)
+
+<br>
+
+**Designed by a Deaf iOS engineer.**  
+**Built with SwiftUI.**  
+**Inspired by accessibility.**
+
+<br>
+
+[Overview](#-overview) •
+[Layouts](#-folded--unfolded-support) •
+[Features](#-features) •
+[Settings](#️-settings) •
+[Technologies](#️-technologies) •
+[Roadmap](#-project-status--roadmap)
+
+</div>
+
+---
+
+> [!IMPORTANT]
+> **Unofficial Redesign Concept**
+>
+> Purple for DUO is an independent SwiftUI project.
+> It is not affiliated with, endorsed by, or maintained by
+> Purple Communications.
+>
+> This project is a UI prototype, not an operational
+> Video Relay Service or emergency-calling application.
+
+---
+
+# 📱 Overview
+
+**Purple for DUO** is an independent concept project exploring how
+Purple Video Relay Service (VRS) could take advantage of modern
+Apple technologies and the possibilities of a foldable iPhone.
+
+The project focuses on:
+
+- 📲 Adaptive folded and unfolded iPhone Duo layouts.
+- ✨ Native SwiftUI navigation and Liquid Glass.
+- 🎥 Modern video calling interfaces.
+- 🧭 Simplified navigation and account management.
+- ♿ Accessibility improvements for Deaf users.
+- ⚙️ Familiar Apple Settings-style controls.
+- 🔄 Consistent experiences across supported layouts.
+
+> **The goal is simple: Make Purple VRS feel like a natural part of iOS.**
+
+## ✨ Project Highlights
+
+| Feature | Description |
+|:---|:---|
+| 📱 **iPhone Duo** | Adaptive folded and unfolded interfaces |
+| 🎨 **Liquid Glass** | Modern Apple interface styling |
+| 📞 **Dial** | Redesigned keypad and camera preview |
+| 🎥 **Call Mode** | Video-first interpreter calling interface |
+| 🕘 **Recents** | Incoming, outgoing, and missed calls |
+| 👥 **Contacts** | Favorites, Apple Contacts, Purple Contacts |
+| 📬 **SignMail** | Modern video messaging interface |
+| ⚙️ **Settings** | Native Apple Settings-inspired design |
+| ⌚ **Apple Watch** | Proposed Call Attention accessibility feature |
+| 🌈 **Personalization** | Accent colors, appearance, and icon themes |
+
+---
+
+# 📲 Folded & Unfolded Support
+
+Purple for DUO is designed to adapt automatically to different
+screen configurations.
+
+The application responds to available screen space without
+requiring users to manually switch between layouts.
+
+## 📱 Folded Mode
+
+When the device is folded, the application provides a familiar,
+compact iPhone experience.
+
+### Features
+
+- Native tab navigation.
+- Optimized single-screen layouts.
+- Accessible controls.
+- Compact video calling interfaces.
+- Familiar iOS navigation patterns.
+- Native SwiftUI toolbars.
+
+## 📖 Unfolded Mode
+
+When the device is unfolded, the interface takes advantage of
+additional display space.
+
+### Features
+
+- Expanded layouts.
+- Side-by-side content.
+- Adaptive navigation.
+- Larger viewing areas.
+- Improved multitasking opportunities.
+- Better use of available screen width.
+
+## 🔄 Layout Comparison
+
+| Feature | 📱 Folded | 📖 Unfolded |
+|:---|:---:|:---:|
+| Native navigation | ✅ | ✅ |
+| Dial keypad | ✅ | ✅ |
+| Camera preview | Compact | Expanded |
+| Video calling UI | Compact | Expanded |
+| Settings navigation | NavigationStack | NavigationSplitView |
+| Adaptive layout | ✅ | ✅ |
+| Liquid Glass | ✅ | ✅ |
+
+<div align="center">
+
+### One application. Two layouts. One consistent experience.
+
+</div>
+
+---
+
+# ✨ Features
+
+## 📞 Dial
+
+A redesigned numeric dial pad built specifically for the
+iPhone Duo experience.
+
+### 📱 Folded Mode
+
+- Traditional numeric dial pad.
+- Automatic phone number formatting.
+- Quick access to video calling.
+- Emergency number recognition.
+- Camera preview button.
+- Clear and accessible call controls.
+
+### 📖 Unfolded Mode
+
+- Dial pad displayed alongside a camera preview.
+- Expanded video viewing area.
+- Adaptive layout based on available screen width.
+- Familiar calling controls.
+
+### 📷 Review Yourself Before Calling
+
+Before placing a call, users can select the camera button
+to preview themselves.
+
+This allows users to check:
+
+- Their appearance.
+- Camera position.
+- Lighting.
+- Signing visibility.
+- Video framing.
+
+The user can review their camera before beginning a VRS conversation.
+
+> [!NOTE]
+> **Camera Development**
+>
+> The current project uses placeholder images for camera previews
+> because the interface is being developed and tested in the
+> iOS Simulator.
+>
+> Real camera functionality can be implemented using Apple's
+> **AVFoundation** framework.
+>
+> A physical iPhone is recommended for testing real camera
+> functionality and video calling behavior.
+
+### 🛠️ Proposed Camera Integration
+
+Apple frameworks that could be used include:
+
+```swift
+import AVFoundation
+import SwiftUI
+```
+
+For example:
+
+```swift
+AVCaptureSession
+AVCaptureDevice
+AVCaptureDeviceInput
+AVCaptureVideoPreviewLayer
+```
+
+These components could replace the current placeholder
+camera preview with a live camera feed.
+
+> [!WARNING]
+> The current Dial and Call Mode screens are UI prototypes.
+> They are not connected to a functional VRS calling service.
+
+---
+
+## 🕘 Recents
+
+A familiar call history interface inspired by native iOS
+calling experiences.
+
+Users can review:
+
+- 📥 **Incoming Calls** — Calls received.
+- 📤 **Outgoing Calls** — Calls placed.
+- ❌ **Missed Calls** — Calls not answered.
+- Contact names.
+- Phone numbers.
+- Call dates and times.
+
+### Design Goal
+
+Make reviewing previous calls simple, familiar, and convenient.
+
+---
+
+## 👥 Contacts
+
+A redesigned contact experience organized into three categories.
+
+### ⭐ Favorites
+
+Quickly access frequently contacted people without searching
+through the entire contact list.
+
+Users can tap a favorite contact for quick access to calling.
+
+**The goal is faster communication with fewer steps.**
+
+### 🍎 Apple Contacts
+
+Integrates with Apple's Contacts framework to access contacts
+stored on the user's device.
+
+```swift
+import Contacts
+```
+
+The interface can display permitted device contacts,
+including names, phone numbers, and profile images.
+
+> [!NOTE]
+> Accessing device contacts requires appropriate user permission.
+
+### 💜 Purple Contacts
+
+A dedicated section for contacts associated with the
+Purple VRS experience.
+
+The interface separates Purple Contacts from Apple Contacts
+while maintaining familiar navigation.
+
+### Additional Contact Features
+
+- Contact profile pictures.
+- Contact information.
+- Favorite management.
+- Quick calling options.
+- Contact details.
+- Search functionality.
+
+### Contact Categories
+
+| Category | Purpose |
+|:---|:---|
+| ⭐ Favorites | Quickly access frequently called people |
+| 🍎 Apple Contacts | Browse contacts stored on the device |
+| 💜 Purple Contacts | Browse Purple-associated contacts |
+
+---
+
+## 🎥 Call Mode
+
+A redesigned video calling interface inspired by the familiar
+Purple VRS calling experience.
+
+### Interface Features
+
+- Interpreter video displayed at the top.
+- User camera preview displayed below.
+- Dialed phone number in the navigation title.
+- Call type displayed as a subtitle.
+- Interpreter identification.
+- Quick access to messaging controls.
+- Dedicated red Hang Up button.
+
+### Example Call Information
+
+```text
+Phone Number: (555) 123-4567
+
+Call Type: Normal Call
+
+Interpreter: Eric: CC8246
+```
+
+### Design Philosophy
+
+The interface prioritizes video visibility because clear
+visual communication is essential during sign language conversations.
+
+> [!WARNING]
+> The current implementation uses sample images to demonstrate
+> the interface.
+>
+> Live interpreter video, real-time calling, networking,
+> and emergency routing are not implemented.
+
+---
+
+## 📬 SignMail
+
+A modernized interface for viewing video messages.
+
+SignMail allows users to browse video messages from their contacts.
+
+### Redesigned Experience
+
+- Video thumbnails.
+- Contact identification.
+- Message information.
+- Familiar playback controls.
+- Clear organization.
+- Native iOS styling.
+- Modern interface layouts.
+
+### Design Goal
+
+Make video messages easier to find, recognize, and view.
+
+---
+
+# ⚙️ Settings
+
+Purple for DUO includes an extensive redesign of the
+Settings interface.
+
+Inspired by Apple's native Settings application, the interface
+uses grouped sections, familiar controls, and clear descriptions.
+
+The Settings screen adapts between folded and unfolded layouts.
+
+### 📱 Folded
+
+Uses familiar navigation patterns such as:
+
+```swift
+NavigationStack
+```
+
+### 📖 Unfolded
+
+Uses adaptive navigation patterns such as:
+
+```swift
+NavigationSplitView
+```
+
+This allows settings categories and their details to appear
+side by side when additional screen space is available.
+
+> [!TIP]
+> Click the sections below to expand and explore
+> the Settings categories.
+
+---
+
+<details open>
+<summary><strong>👤 Account</strong></summary>
+
+### Account Management
+
+Manage Purple VRS account information.
+
+**Features:**
+
+- View account details.
+- Manage phone numbers.
+- Add another account.
+- Access Sign Out from the top navigation toolbar.
+
+The goal is to keep important account actions
+easy to find.
+
+</details>
+
+---
+
+<details>
+<summary><strong>🆘 Emergency SOS</strong></summary>
+
+### Emergency SOS
+
+Access emergency calling information and settings.
+
+**Features:**
+
+- E911 address management.
+- Emergency calling information.
+
+> [!CAUTION]
+> Emergency calling requires verified, production-grade
+> integration.
+>
+> These settings are interface concepts only.
+
+</details>
+
+---
+
+<details>
+<summary><strong>📱 Devices</strong></summary>
+
+### Device Management
+
+Manage devices associated with a Purple VRS account.
+
+**Features:**
+
+- View registered devices.
+- Identify device availability.
+- Configure incoming call preferences for individual devices.
+
+</details>
+
+---
+
+<details>
+<summary><strong>🌐 Languages & Interpretation</strong></summary>
+
+### Languages & Interpretation
+
+Customize language and interpretation preferences.
+
+**Settings:**
+
+- Application Language.
+- Interpreter Speak.
+- Interpreter Spanish by Contact.
+- Announce Relay.
+- VCO & HCO.
+- Special Instructions.
+
+These settings help users customize their preferred
+communication experience.
+
+</details>
+
+---
+
+<details>
+<summary><strong>📤 Outgoing Calls</strong></summary>
+
+### Outgoing Calls
+
+Configure outgoing calling preferences.
+
+**Settings:**
+
+- Voice Calling.
+- Voice for VRS Calls.
+
+</details>
+
+---
+
+<details>
+<summary><strong>📥 Incoming Calls</strong></summary>
+
+### Incoming Calls
+
+Customize incoming call behavior.
+
+**Settings:**
+
+- Audio.
+- Video.
+- Send Portrait Video.
+
+</details>
+
+---
+
+<details>
+<summary><strong>📞 Call Management</strong></summary>
+
+### Call Management
+
+Manage call-related preferences.
+
+**Settings:**
+
+- Call Waiting.
+- Mute Receiving Calls.
+- Do Not Disturb.
+
+</details>
+
+---
+
+# ⌚ Apple Watch — Call Attention
+
+## 💜 An Accessibility Concept
+
+**One of my favorite accessibility ideas in this project.**
+
+Waiting on hold during a VRS call can be frustrating.
+
+Imagine calling a business and being placed on hold
+for an extended period.
+
+Instead of sitting in front of the iPhone and continuously
+watching the interpreter, the Deaf caller could step away.
+
+They could:
+
+- 🍳 Prepare food.
+- 🎮 Play a game.
+- 🏠 Complete household tasks.
+- 🚶 Move around their home.
+- 📱 Continue other activities while waiting.
+
+### 🔔 How Call Attention Could Work
+
+When the hold ends and the interpreter needs the caller's
+attention, the interpreter could press a dedicated
+**Notify Caller** button.
+
+The system would then send an attention notification
+to the caller's Apple Watch.
+
+The watch could provide a haptic alert, helping the caller
+recognize that the interpreter is ready to continue.
+
+### ⚙️ Call Attention Setting
+
+```text
+Apple Watch
+
+Call Attention                    ON / OFF
+```
+
+> **Receive a haptic notification on your Apple Watch
+> when your interpreter needs your attention during a call.**
+
+### 🔄 Proposed Interaction Flow
+
+```mermaid
+flowchart TD
+    A[Caller is placed on hold]
+    B[Caller steps away from iPhone]
+    C[Interpreter sees hold has ended]
+    D[Interpreter taps Notify Caller]
+    E[Secure notification is delivered]
+    F[Apple Watch provides haptic alert]
+    G[Caller returns to conversation]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+```
+
+### ♿ Why This Matters
+
+Deaf callers should not have to continuously watch
+their phones during long hold periods simply because
+they cannot hear when someone returns.
+
+Call Attention explores a more flexible and accessible
+waiting experience.
+
+> [!IMPORTANT]
+> **Accessibility First**
+>
+> Call Attention is designed to help Deaf users manage
+> long hold periods without continuously watching
+> the interpreter.
+
+> [!NOTE]
+> **Technical Status**
+>
+> This is a proposed feature, not an implemented
+> Apple Watch integration.
+>
+> It would require:
+>
+> - Interpreter-side support.
+> - Secure notification delivery.
+> - iPhone and watchOS integration.
+> - Appropriate notification permissions.
+> - Handling delayed or missed alerts.
+>
+> Haptic delivery depends on Apple Watch notification
+> settings and device state.
+
+---
+
+# ⚙️ Additional Settings
+
+<details>
+<summary><strong>🎤 Microphone</strong></summary>
+
+### Microphone
+
+Configure the default microphone state when beginning a call.
+
+**Options:**
+
+- Mute.
+- Unmute.
+
+</details>
+
+---
+
+<details>
+<summary><strong>📶 Video & Network</strong></summary>
+
+### Video & Network
+
+Customize video quality and network preferences.
+
+**Options:**
+
+- Data Saver.
+- Standard.
+- High Quality.
+- Tunneling.
+
+</details>
+
+---
+
+<details>
+<summary><strong>📇 Contacts</strong></summary>
+
+### Contacts Settings
+
+Choose how contacts are displayed.
+
+**Options:**
+
+- Purple Contacts.
+- Device Contacts.
+- Sort by First Name.
+- Sort by Last Name.
+
+</details>
+
+---
+
+<details>
+<summary><strong>🎨 Appearance & Display</strong></summary>
+
+### Appearance & Display
+
+Personalize the application's appearance.
+
+#### Appearance
+
+- System.
+- Light.
+- Dark.
+
+#### 🌈 Accent Color
+
+Purple for DUO includes customizable accent colors
+throughout the interface.
+
+Available colors:
+
+| Color | Available |
+|:---|:---:|
+| 🟣 Purple | ✅ |
+| 🔵 Blue | ✅ |
+| 🟢 Green | ✅ |
+| 🟠 Orange | ✅ |
+| 🩷 Pink | ✅ |
+| 🔴 Red | ✅ |
+| 🟡 Yellow | ✅ |
+| 🩵 Teal | ✅ |
+| 🟣 Indigo | ✅ |
+| 🟢 Mint | ✅ |
+| 🔵 Cyan | ✅ |
+| 🟤 Brown | ✅ |
+| ⚪ Gray | ✅ |
+
+The selected color is used throughout supported
+interface elements.
+
+#### 📱 Icon Theme
+
+The Settings interface also includes an option
+for selecting an application icon theme.
+
+The goal is to provide a more personal experience
+while maintaining a consistent native design.
+
+</details>
+
+---
+
+<details>
+<summary><strong>💬 Messages & Greetings</strong></summary>
+
+### Messages & Greetings
+
+Customize messaging and greeting preferences.
+
+**Settings:**
+
+- Chat Preview Lines.
+- Greeting.
+- Greeting Delay.
+- Saved Texts.
+
+</details>
+
+---
+
+<details>
+<summary><strong>🔒 Privacy & Security</strong></summary>
+
+### Privacy & Security
+
+Manage privacy and calling preferences.
+
+**Settings:**
+
+- Encrypt Calls.
+- Hide Caller ID.
+- Block Anonymous Callers.
+- Blocked Contacts & Numbers.
+
+> [!NOTE]
+> These are interface concepts.
+>
+> Production security features require corresponding
+> backend and calling-service implementations.
+
+</details>
+
+---
+
+<details>
+<summary><strong>💜 Support</strong></summary>
+
+### Support
+
+Access useful information and support resources.
+
+**Options:**
+
+- Terms & Conditions.
+- Privacy Policy.
+- Customer Support.
+- Help Center.
+- Rate Purple.
+
+</details>
+
+---
+
+# 🧩 Native SwiftUI Navigation
+
+One of the primary goals of Purple for DUO is to reduce
+reliance on custom navigation systems when native SwiftUI
+components can provide a better adaptive experience.
+
+## Apple Technologies
+
+The project explores:
+
+- `TabView`
+- `NavigationStack`
+- `NavigationSplitView`
+- Native toolbars.
+- Native lists and sections.
+- SwiftUI sheets.
+- Adaptive layouts.
+- Liquid Glass styling.
+
+### Example SwiftUI Components
+
+```swift
+import SwiftUI
+
+struct ExampleNavigationView: View {
+
+    var body: some View {
+
+        NavigationStack {
+
+            List {
+
+                Section("Example") {
+
+                    NavigationLink("Settings") {
+
+                        Text("Settings Detail")
+
+                    }
+
+                }
+
+            }
+            .navigationTitle("Purple for DUO")
+
+        }
+
+    }
+
+}
+```
+
+### Why Native SwiftUI?
+
+Using native components helps the interface respond
+more naturally to different screen sizes and configurations.
+
+It can also reduce the amount of custom layout code
+required to support new Apple devices.
+
+## 🗺️ Application Navigation
+
+```mermaid
+flowchart TD
+
+    A[Purple for DUO]
+
+    A --> B[Dial]
+    A --> C[Recents]
+    A --> D[Contacts]
+    A --> E[SignMail]
+    A --> F[Settings]
+
+    B --> G[Call Mode]
+
+    D --> H[Favorites]
+    D --> I[Apple Contacts]
+    D --> J[Purple Contacts]
+
+    F --> K[Account]
+    F --> L[Calling Preferences]
+    F --> M[Apple Watch]
+    F --> N[Appearance]
+    F --> O[Privacy & Security]
+
+    M --> P[Call Attention Concept]
+```
+
+> [!NOTE]
+> This diagram illustrates the intended interface
+> structure and feature concepts, not a production
+> service architecture.
+
+---
+
+# 🛠️ Technologies
+
+| Technology | Purpose | Status |
+|:---|:---|:---|
+| **Swift** | Primary programming language | Used |
+| **SwiftUI** | User interface development | Used |
+| **Contacts** | Accessing device contacts | Used |
+| **AppStorage** | Saving local preferences | Used |
+| **StoreKit** | Native App Store review requests | UI / Integration |
+| **AVFoundation** | Real camera preview | Proposed |
+| **watchOS** | Apple Watch companion experience | Proposed |
+| **Xcode** | Development environment | Used |
+| **iOS Simulator** | UI development and testing | Used |
+
+---
+
+# 🚧 Project Status & Roadmap
+
+## Current Status
+
+**Independent UI Concept / Prototype**
+
+Purple for DUO is an experimental redesign project.
+
+Some interfaces are implemented as working SwiftUI prototypes,
+while others contain placeholders or planned functionality.
+
+The project does not currently provide a production VRS service.
+
+## ✅ Interface Development
+
+- [x] Folded and unfolded layout concepts.
+- [x] Dial interface.
+- [x] Camera preview button.
+- [x] Call Mode interface with sample images.
+- [x] Contacts categories.
+- [x] Apple Contacts fetching UI.
+- [x] Apple Settings-inspired interface.
+- [x] Adaptive navigation concepts.
+- [x] Accent color customization interface.
+- [ ] Complete validation of all screens.
+- [ ] Add screenshots and demonstration videos.
+
+## 🔧 Future Integrations
+
+- [ ] Replace camera placeholders with AVFoundation.
+- [ ] Implement real camera previews.
+- [ ] Integrate authorized VRS calling services.
+- [ ] Integrate Purple account services.
+- [ ] Implement real SignMail playback.
+- [ ] Prototype Apple Watch Call Attention.
+- [ ] Validate accessibility and privacy.
+- [ ] Validate security and emergency calling requirements.
+
+> [!WARNING]
+> This project does not provide live interpreter connections,
+> real video calling, emergency call routing,
+> account authentication, or secure messaging services.
+
+---
+
+# 📸 Screenshots
+
+Screenshots of the folded and unfolded interfaces
+can be added to this section.
+
+Suggested organization:
+
+```text
+Purple-for-DUO/
+│
+├── README.md
+│
+├── Screenshots/
+│   │
+│   ├── Dial-Folded.png
+│   ├── Dial-Unfolded.png
+│   │
+│   ├── CallMode-Folded.png
+│   ├── CallMode-Unfolded.png
+│   │
+│   ├── Contacts-Folded.png
+│   ├── Contacts-Unfolded.png
+│   │
+│   ├── Settings-Folded.png
+│   └── Settings-Unfolded.png
+│
+└── Purple-for-DUO/
+```
+
+<details>
+<summary><strong>📸 Example Screenshot Gallery HTML</strong></summary>
+
+After adding your screenshots, you can use:
+
+```html
+<div align="center">
+
+  <img
+    src="Screenshots/Dial-Folded.png"
+    alt="Dial Folded"
+    width="280"
+  />
+
+  <img
+    src="Screenshots/Dial-Unfolded.png"
+    alt="Dial Unfolded"
+    width="520"
+  />
+
+</div>
+```
+
+</details>
+
+---
+
+# 💌 A Note to Purple's Engineering Team
+
+Hello Purple Engineering Team! 👋
+
+I'm a **Deaf iOS engineer** who enjoys building applications
+with Swift and SwiftUI.
+
+I created **Purple for DUO** as a personal redesign concept
+to explore how Purple VRS could evolve with Apple's modern
+interface technologies and future adaptive devices.
+
+As someone who understands the importance of accessible
+video communication, I wanted to explore improvements
+that could make the application feel more intuitive,
+flexible, and native to iOS.
+
+One of my main goals was to demonstrate how SwiftUI's
+native navigation components can simplify support
+for different device layouts.
+
+Rather than relying entirely on custom navigation systems,
+features such as `TabView` and `NavigationSplitView`
+can help applications adapt to available screen space.
+
+I believe this approach is worth exploring as Apple
+continues developing its platforms and adaptive
+interface technologies.
+
+## ⌚ My Apple Watch Accessibility Idea
+
+I also wanted to share my **Apple Watch Call Attention** concept.
+
+This idea comes from a simple accessibility concern:
+
+Deaf users may spend long periods waiting on hold
+while watching an interpreter.
+
+A notification from the interpreter to the caller's
+Apple Watch could make that experience much more convenient.
+
+It is a small concept, but I believe thoughtful accessibility
+features can make a meaningful difference.
+
+## 💜 My Message
+
+I hope this project provides useful design inspiration
+for future Purple VRS experiences.
+
+Please feel free to explore the SwiftUI implementation
+and consider ideas that may be helpful, subject to
+the repository's license and applicable rights.
+
+Thank you for supporting accessible communication.
+
+**Built with creativity, SwiftUI, and a passion for accessibility. 💜**
+
+---
+
+# ⚠️ Disclaimer
+
+Purple for DUO is an independent, unofficial design
+and development concept.
+
+This repository is not an official Purple VRS application
+and is not affiliated with, endorsed by, or maintained
+by Purple Communications.
+
+All references to Purple VRS are used to identify
+the service that inspired this redesign.
+
+Any third-party trademarks, branding, and service names
+remain the property of their respective owners.
+
+The project is intended for:
+
+- Educational purposes.
+- UI experimentation.
+- Accessibility-focused design exploration.
+- SwiftUI development demonstrations.
+
+It is not a production communications service.
+
+## 📄 Licensing
+
+No license is specified in this README.
+
+Review the repository's `LICENSE` file, if present,
+before reusing or distributing code.
+
+**Public visibility does not automatically grant
+permission to reuse the code.**
+
+---
+
+<div align="center">
+
+# 💜 Final Thoughts
+
+> **Technology should adapt to people — not the other way around.**
+
+Purple for DUO explores what happens when modern
+Apple interface design meets the communication
+needs of Deaf users.
+
+<br>
+
+**Designed by a Deaf iOS engineer.**
+
+**Built with SwiftUI.**
+
+**Inspired by accessibility.**
+
+**Made for the future of adaptive iPhone experiences. 💜**
+
+</div>
