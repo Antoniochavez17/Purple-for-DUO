@@ -72,6 +72,9 @@ The interface responds to available screen space without requiring users to manu
 A redesigned dial pad built specifically for the iPhone Duo experience.
 
 ### 📱 Folded Mode
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 8 22 28 AM" src="https://github.com/user-attachments/assets/0ed78b19-c9cc-407b-83e6-0dd706d2a27c" />
+Preview yourself
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 10 00 55 AM" src="https://github.com/user-attachments/assets/121db744-fc82-41e3-a68d-0c3e3e6a85b3" />
 
 - Traditional numeric dial pad.
 - Phone number formatting.
@@ -81,7 +84,7 @@ A redesigned dial pad built specifically for the iPhone Duo experience.
 - Clear and accessible call controls.
 
 ### 📖 Unfolded Mode
-
+<img width="1042" height="748" alt="Screenshot 2026-12-14 at 8 21 50 AM" src="https://github.com/user-attachments/assets/7937eec2-0d65-4fb6-b78e-8b6d05ff406a" />
 - Dial pad displayed alongside a camera preview.
 - Expanded video viewing area.
 - Adaptive layout based on available screen width.
