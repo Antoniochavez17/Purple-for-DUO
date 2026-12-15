@@ -72,9 +72,12 @@ The interface responds to available screen space without requiring users to manu
 A redesigned dial pad built specifically for the iPhone Duo experience.
 
 ### 📱 Folded Mode
-<img width="555" height="748" alt="Screenshot 2026-12-14 at 8 22 28 AM" src="https://github.com/user-attachments/assets/0ed78b19-c9cc-407b-83e6-0dd706d2a27c" />
-Preview yourself
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 8 22 28 AM" src="https://github.com/user-attachments/assets/0ed78b19-c9cc-407b-83e6-0dd706d2a27c"/>
+
 <img width="555" height="748" alt="Screenshot 2026-12-14 at 10 00 55 AM" src="https://github.com/user-attachments/assets/121db744-fc82-41e3-a68d-0c3e3e6a85b3" />
+
+Preview yourself
+
 
 - Traditional numeric dial pad.
 - Phone number formatting.
@@ -82,6 +85,10 @@ Preview yourself
 - Emergency number recognition.
 - Camera preview button.
 - Clear and accessible call controls.
+
+### 911 dial UI
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 10 47 42 PM" src="https://github.com/user-attachments/assets/ce2be57b-e129-42ab-b9fa-4c2eb2488c16" />
+
 
 ### 📖 Unfolded Mode
 <img width="1042" height="748" alt="Screenshot 2026-12-14 at 8 21 50 AM" src="https://github.com/user-attachments/assets/7937eec2-0d65-4fb6-b78e-8b6d05ff406a" />
@@ -109,6 +116,9 @@ A physical device is recommended for testing real camera functionality and video
 ---
 
 ## 🕘 Recents
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 10 39 01 PM" src="https://github.com/user-attachments/assets/90460449-122d-4d42-90b0-f2f34140a440" />
+
+
 
 A familiar call history interface inspired by native iOS calling experiences.
 
@@ -125,6 +135,7 @@ The goal is to make reviewing previous calls simple and convenient.
 ---
 
 ## 👥 Contacts
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 10 44 54 PM" src="https://github.com/user-attachments/assets/f9f81dfd-be87-4c2a-8055-6e21b422c100" />
 
 A redesigned contact experience organized into three categories.
 
@@ -157,6 +168,7 @@ The interface separates these categories while keeping navigation familiar and e
 ---
 
 ## 🎥 Call Mode
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 10 45 53 PM" src="https://github.com/user-attachments/assets/dd135f15-09dd-4e82-860d-2fa643366ed5" />
 
 A redesigned video calling interface inspired by the familiar Purple VRS calling experience.
 
@@ -177,6 +189,7 @@ The design prioritizes video visibility because clear visual communication is es
 ---
 
 ## 📬 SignMail
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 10 48 24 PM" src="https://github.com/user-attachments/assets/8e44893d-42f6-4f5e-a873-dba951fe0646" />
 
 A modernized interface for viewing video messages.
 
@@ -197,6 +210,17 @@ The goal is to make video messages easier to find, recognize, and view.
 
 # ⚙️ Settings
 
+### 📱 Folded Mode
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 10 48 39 PM" src="https://github.com/user-attachments/assets/37112aa4-08b3-4775-b438-e01ac7cebf53" />
+
+### 📱 Unfolded Mode
+
+<img width="1043" height="748" alt="Screenshot 2026-12-14 at 10 49 43 PM" src="https://github.com/user-attachments/assets/a6c077e7-68fe-4457-9b0d-5172cdf17d9b" />
+
+### 15 Degree Unfolded Mode
+<img width="1043" height="748" alt="Screenshot 2026-12-14 at 10 49 58 PM" src="https://github.com/user-attachments/assets/df24e3cb-e94b-437b-9be3-e1f15684514b" />
+
+
 Purple for DUO includes an extensive redesign of the Settings interface.
 
 Inspired by Apple's native Settings application, the interface uses **grouped sections, familiar controls, and clear descriptions**.
@@ -206,6 +230,8 @@ The Settings screen automatically adapts between folded and unfolded layouts.
 In unfolded mode, the interface can use `NavigationSplitView` to display settings categories and their details side by side.
 
 ---
+
+<img width="555" height="748" alt="Screenshot 2026-12-14 at 10 48 39 PM" src="https://github.com/user-attachments/assets/37112aa4-08b3-4775-b438-e01ac7cebf53" />
 
 ## 👤 Account
 
@@ -238,6 +264,7 @@ Manage devices associated with a Purple VRS account.
 - Configure incoming call preferences for individual devices.
 
 ---
+<img width="567" height="748" alt="Screenshot 2026-12-14 at 10 51 27 PM" src="https://github.com/user-attachments/assets/b95f686d-16c7-41d8-be72-85065a2d9a68" />
 
 ## 🌐 Languages & Interpretation
 
@@ -262,6 +289,7 @@ Configure outgoing calling preferences.
 - Voice for VRS Calls.
 
 ---
+<img width="567" height="748" alt="Screenshot 2026-12-14 at 10 52 03 PM" src="https://github.com/user-attachments/assets/4daad0a8-54b2-41b5-a559-9297a83a559e" />
 
 ## 📥 Incoming Calls
 
@@ -326,6 +354,7 @@ Call Attention explores a more flexible and accessible waiting experience.
 > **Technical Note:** This is a proposed feature, not an implemented Apple Watch integration. It would require interpreter-side support, secure notification delivery, and appropriate iPhone/watchOS integration. Haptic delivery depends on Apple Watch notification settings and device state.
 
 ---
+<img width="567" height="748" alt="Screenshot 2026-12-14 at 10 52 25 PM" src="https://github.com/user-attachments/assets/4bb26ead-d61e-4710-a544-32a954310102" />
 
 ## 🎤 Microphone
 
@@ -352,11 +381,12 @@ Customize video quality and network preferences.
 Choose how contacts are displayed.
 
 - Purple Contacts.
-- Device Contacts.
+- Device Contacts. (Apple Contacts)
 - Sort by First Name.
 - Sort by Last Name.
 
 ---
+<img width="567" height="748" alt="Screenshot 2026-12-14 at 10 53 32 PM" src="https://github.com/user-attachments/assets/7c4110aa-0f57-4307-b680-2edef8555d77" />
 
 ## 🎨 Appearance & Display
 
@@ -408,6 +438,7 @@ Customize messaging and greeting preferences.
 - Saved Texts.
 
 ---
+<img width="567" height="748" alt="Screenshot 2026-12-14 at 10 54 20 PM" src="https://github.com/user-attachments/assets/d663d44c-1578-45c5-af09-3238cb3a475b" />
 
 ## 🔒 Privacy & Security
 
